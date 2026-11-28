@@ -1,14 +1,14 @@
 {
-  "circuit": "las_vegas",
-  "display_name": "Las Vegas Grand Prix",
-  "session_type": "R",
+  "circuit": "lusail",
+  "display_name": "Qatar Grand Prix",
+  "session_type": "FP3",
   "current_lap": 0,
-  "total_laps": 50,
-  "laps_remaining": 50,
+  "total_laps": 57,
+  "laps_remaining": 57,
   "track_status": "1",
   "track_status_label": "green",
   "sc_active": false,
   "drivers": [],
   "live": false,
-  "generated_at": "2026-11-23T04:05:13.623044+00:00"
+  "generated_at": "2026-11-28T13:45:56.179046+00:00"
 }
