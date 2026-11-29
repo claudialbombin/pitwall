@@ -1,7 +1,7 @@
 {
   "circuit": "lusail",
   "display_name": "Qatar Grand Prix",
-  "session_type": "FP3",
+  "session_type": "R",
   "current_lap": 0,
   "total_laps": 57,
   "laps_remaining": 57,
@@ -10,5 +10,5 @@
   "sc_active": false,
   "drivers": [],
   "live": false,
-  "generated_at": "2026-11-28T13:45:56.179046+00:00"
+  "generated_at": "2026-11-29T18:44:15.943476+00:00"
 }
